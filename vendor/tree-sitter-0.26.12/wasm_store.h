@@ -5,7 +5,7 @@
 extern "C" {
 #endif
 
-#include """api.h"
+#include "api.h"
 #include "./parser.h"
 
 bool ts_wasm_store_start(TSWasmStore *self, TSLexer *lexer, const TSLanguage *language);

@@ -239,8 +239,8 @@ fn modify_include_paths(path: PathBuf) -> anyhow::Result<()> {
         }
 
         let contents = fs::read_to_string(val.path())?;
-        let modified_contents = contents.replace("tree_sitter/", "\"\"");
-        let modified_contents = modified_contents.replace("unicode/", "\"\"");
+        let modified_contents = contents.replace("tree_sitter/", "");
+        let modified_contents = modified_contents.replace("unicode/", "");
         fs::write(val.path(), modified_contents)?;
     }
     Ok(())
